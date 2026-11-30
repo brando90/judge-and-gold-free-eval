@@ -1,0 +1,85 @@
+{
+ "rule": "PREREG.md Part B",
+ "existing_math500_p1_fr": {
+  "llama31_8b": 0.3965,
+  "qwen25_7b": 0.724,
+  "qwen3_4b": 0.709625,
+  "qwen3_1p7b": 0.64025,
+  "dsmath_7b_rl": 0.506,
+  "mistral_7b": 0.105125,
+  "qwen3_8b": 0.713875,
+  "qwen35_4b": 0.57075,
+  "llama3_8b": 0.238625,
+  "dsmath_7b_inst": 0.413
+ },
+ "pilot": {
+  "Qwen/Qwen3.5-9B": {
+   "pilot_p1_fr": 0.584,
+   "eligible": true,
+   "score": 1,
+   "close_to": [
+    "qwen35_4b"
+   ],
+   "truncated": 0.444
+  },
+  "Qwen/Qwen3-Coder-30B-A3B-Instruct": {
+   "pilot_p1_fr": 0.706,
+   "eligible": false,
+   "score": 3,
+   "close_to": [
+    "qwen25_7b",
+    "qwen3_4b",
+    "qwen3_8b"
+   ],
+   "truncated": 0.293
+  },
+  "Qwen/Qwen3.6-27B": {
+   "pilot_p1_fr": 0.594,
+   "eligible": true,
+   "score": 2,
+   "close_to": [
+    "qwen3_1p7b",
+    "qwen35_4b"
+   ],
+   "truncated": 0.428
+  },
+  "Qwen/Qwen3-14B": {
+   "pilot_p1_fr": 0.738,
+   "eligible": false,
+   "score": 3,
+   "close_to": [
+    "qwen25_7b",
+    "qwen3_4b",
+    "qwen3_8b"
+   ],
+   "truncated": 0.243
+  },
+  "Qwen/Qwen3.5-2B": {
+   "pilot_p1_fr": 0.412,
+   "eligible": false,
+   "score": 2,
+   "close_to": [
+    "llama31_8b",
+    "dsmath_7b_inst"
+   ],
+   "truncated": 0.608
+  },
+  "Qwen/Qwen3.5-0.8B": {
+   "pilot_p1_fr": 0.258,
+   "eligible": false,
+   "score": 1,
+   "close_to": [
+    "llama3_8b"
+   ],
+   "truncated": 0.669
+  }
+ },
+ "selected": [
+  "Qwen/Qwen3.6-27B",
+  "Qwen/Qwen3.5-9B",
+  "Qwen/Qwen3-Coder-30B-A3B-Instruct"
+ ],
+ "filled_outside_range": [
+  "Qwen/Qwen3-Coder-30B-A3B-Instruct"
+ ]
+}
