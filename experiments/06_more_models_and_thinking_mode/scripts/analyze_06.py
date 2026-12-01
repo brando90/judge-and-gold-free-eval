@@ -358,7 +358,7 @@ def render(R):
         if "table" not in r:
             continue
         lines += [f"## Part C: thinking mode, {name}, first {r['n_problems']} problems, n={r['n']} (subset)", "",
-                  "| model | pass@1 fr | SC fr | truncated | " + "|", "|---|---:|---:|---:|"]
+                  "| model | pass@1 fr | SC fr | truncated |", "|---|---:|---:|---:|"]
         for m in sorted(r["models"], key=lambda m: -r["table"][m]["p1_fr"]):
             t = r["table"][m]
             lines.append(f"| {nm(m)} | {t['p1_fr']:.3f} | {t['sc_fr']:.3f} | {t['truncated']:.2f} |")
