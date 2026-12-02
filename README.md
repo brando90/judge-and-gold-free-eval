@@ -293,6 +293,7 @@ NEXT.md                                 experiment 05 protocol (GSM8K, same ten 
 experiments/03_model_level_ranking_sc/  model-level SC vs pass@1 (MATH-500)
 experiments/04_format_robust_sc_and_more_models/  format-robust SC, Parts A and B
 experiments/05_gsm8k_format_robust_sc/  format-robust SC on GSM8K (preregistered, not sampled)
+experiments/08_sc_sanity_battery_start_01Dec2026/  model-level SC_fr sanity battery S1-S6 (preregistered, not yet run)
 papers/                                 the papers phase (see papers/README.md)
   A-certificate/  B-reference-matching/  D-reference-laws/   paper sources + PDFs
   analysis/                               canonical number layer: JSON artifacts + committed producers (MANIFEST.md)
